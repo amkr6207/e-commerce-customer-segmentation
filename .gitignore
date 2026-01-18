@@ -1,0 +1,16 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data files (Generated)
+customers.csv
+orders.csv
+rfm_segments.csv
+
+# Documentation (Private)
+docs/
+
+# OS/System
+.DS_Store
+.streamlit/
